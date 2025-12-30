@@ -1,0 +1,28 @@
+server:
+  port: 8002
+
+
+spring:
+ application:
+  name: ContentMS
+ cloud:
+  consul:
+   enabled: false
+   discovery:
+    enabled: false
+    hostname: localhost
+   host: localhost
+   config:
+    enabled: false
+    prefixes: config
+    defaultContext: application
+    format: YAML 
+ datasource:
+    url: jdbc:mysql://localhost:3306/linkedin_content
+    username: root
+    password: 
+ jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    

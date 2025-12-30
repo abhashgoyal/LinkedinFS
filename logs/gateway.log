@@ -1,0 +1,10 @@
+./mvnw: line 280: /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/GatewayMS/.mvn/wrapper/maven-wrapper.properties: No such file or directory
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0Warning: Failed to open the file 
+Warning: /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/GatewayMS/
+Warning: .mvn/wrapper/maven-wrapper.jar: No such file or directory
+  0 58727    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (56) Failure writing output to destination, passed 1360 returned 4294967295
+Error: Could not find or load main class org.apache.maven.wrapper.MavenWrapperMain
+Caused by: java.lang.ClassNotFoundException: org.apache.maven.wrapper.MavenWrapperMain

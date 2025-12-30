@@ -1,0 +1,49 @@
+server:
+ port: 8004
+
+spring:
+ application:
+   name: RecruitmentMS
+
+ cloud:
+   consul:
+     host: localhost
+     discovery:
+       hostname: localhost
+     config:
+       enabled: true
+       prefixes: config
+       defaultContext: application
+       format: YAML
+
+ datasource:
+   url: jdbc:mysql://localhost:3306/linkedin_recruitment_db
+   username: root
+   password: root
+
+ jpa:
+   hibernate:
+     ddl-auto: update
+   show-sql: true
+
+
+# ===============================
+# RESILIENCE4J CONFIGURATION
+# ===============================
+resilience4j:
+ circuitbreaker:
+   instances:
+     jobControllerCB:
+       slidingWindowType: COUNT_BASED
+       slidingWindowSize: 1
+       minimumNumberOfCalls: 5
+       failureRateThreshold: 50
+       waitDurationInOpenState: 60s
+       permittedNumberOfCallsInHalfOpenState: 3
+       automaticTransitionFromOpenToHalfOpenEnabled: true
+#
+# timelimiter:
+#   instances:
+#     jobControllerCB:
+#       timeoutDuration: 3s
+#       cancelRunningFuture: true

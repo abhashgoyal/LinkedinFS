@@ -1,0 +1,448 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--------------------------< [0;36mcom.infy:UserMS[0;1m >---------------------------[m
+[[1;34mINFO[m] [1mBuilding UserMS 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32mspring-boot-maven-plugin:3.1.4:run[m [1m(default-cli)[0;1m > [0;1mtest-compile[m @ [36mUserMS[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36mUserMS[0;1m ---[m
+[[1;34mINFO[m] Copying 2 resources from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 4 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.11.0:compile[m [1m(default-compile)[m @ [36mUserMS[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module! :source
+[[1;34mINFO[m] Compiling 18 source files with javac [debug release 21] to target/classes
+[[1;34mINFO[m] -------------------------------------------------------------
+[[1;31mERROR[m] COMPILATION ERROR : 
+[[1;34mINFO[m] -------------------------------------------------------------
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[88,21] cannot find symbol
+  symbol:   class RequestParam
+  location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[43,16] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[43,87] cannot find symbol
+  symbol:   method getEmail()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[53,16] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[53,73] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[59,16] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[59,93] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[89,16] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[46,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[46,67] cannot find symbol
+  symbol:   method getEmail()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[48,28] cannot find symbol
+  symbol:   method getPassword()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[48,65] cannot find symbol
+  symbol:   method getConfirmPassword()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[52,56] cannot find symbol
+  symbol:   method getEmail()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[57,63] cannot find symbol
+  symbol:   method getPassword()
+  location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[58,12] cannot find symbol
+  symbol:   method setCreatedAt(java.time.LocalDateTime)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[59,12] cannot find symbol
+  symbol:   method setUpdatedAt(java.time.LocalDateTime)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[64,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[64,70] cannot find symbol
+  symbol:   method getId()
+  location: variable savedUser of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[71,12] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[71,60] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[73,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[75,20] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[75,84] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[80,16] cannot find symbol
+  symbol:   method getAccountLockedUntil()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[80,56] cannot find symbol
+  symbol:   method getAccountLockedUntil()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[81,88] cannot find symbol
+  symbol:   method getAccountLockedUntil()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[87,45] cannot find symbol
+  symbol:   method getPassword()
+  location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[87,65] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[93,12] cannot find symbol
+  symbol:   method setFailedLoginAttempts(int)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[94,12] cannot find symbol
+  symbol:   method setLastFailedLoginAttempt(<nulltype>)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[95,12] cannot find symbol
+  symbol:   method setAccountLockedUntil(<nulltype>)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[99,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[99,57] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[104,40] cannot find symbol
+  symbol:   method getFailedLoginAttempts()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[105,12] cannot find symbol
+  symbol:   method setLastFailedLoginAttempt(java.time.LocalDateTime)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[107,16] cannot find symbol
+  symbol:   method getFailedLoginAttempts()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[109,20] cannot find symbol
+  symbol:   method getLastFailedLoginAttempt()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[110,20] cannot find symbol
+  symbol:   method getLastFailedLoginAttempt()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[112,20] cannot find symbol
+  symbol:   method setFailedLoginAttempts(int)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[115,20] cannot find symbol
+  symbol:   method setAccountLockedUntil(java.time.LocalDateTime)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[116,16] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[116,60] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[134,21] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[135,39] cannot find symbol
+  symbol:   method getFirstName()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[137,21] cannot find symbol
+  symbol:   method getLastName()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[138,38] cannot find symbol
+  symbol:   method getLastName()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[140,21] cannot find symbol
+  symbol:   method getHeadline()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[141,38] cannot find symbol
+  symbol:   method getHeadline()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[143,21] cannot find symbol
+  symbol:   method getJobTitle()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[144,38] cannot find symbol
+  symbol:   method getJobTitle()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[146,21] cannot find symbol
+  symbol:   method getLocation()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[147,38] cannot find symbol
+  symbol:   method getLocation()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[149,21] cannot find symbol
+  symbol:   method getSummary()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[150,37] cannot find symbol
+  symbol:   method getSummary()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[152,21] cannot find symbol
+  symbol:   method getProfilePhotoUrl()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[153,45] cannot find symbol
+  symbol:   method getProfilePhotoUrl()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[155,21] cannot find symbol
+  symbol:   method getEducation()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[156,39] cannot find symbol
+  symbol:   method getEducation()
+  location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[159,12] cannot find symbol
+  symbol:   method setUpdatedAt(java.time.LocalDateTime)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[160,12] cannot find symbol
+  symbol:   method setProfileSetupComplete(boolean)
+  location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[177,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/dto/ApiResponse.java:[19,15] cannot infer type arguments for com.infy.userms.dto.ApiResponse<>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/dto/ApiResponse.java:[23,15] cannot infer type arguments for com.infy.userms.dto.ApiResponse<>
+  reason: cannot infer type-variable(s) T
+    (actual and formal argument lists differ in length)
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[23,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[30,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[37,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[44,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[57,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[64,8] cannot find symbol
+  symbol:   variable log
+  location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;34mINFO[m] 69 errors 
+[[1;34mINFO[m] -------------------------------------------------------------
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  3.004 s
+[[1;34mINFO[m] Finished at: 2025-12-30T01:23:43+05:30
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile[m [1m(default-compile)[m on project [36mUserMS[m: [1;31mCompilation failure[m: Compilation failure: 
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[88,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   class RequestParam
+[[1;31mERROR[m]   location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[43,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[43,87] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[53,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[53,73] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[59,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[59,93] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/api/UserAPI.java:[89,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.api.UserAPI
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[46,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[46,67] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[48,28] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getPassword()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[48,65] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getConfirmPassword()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[52,56] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[57,63] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getPassword()
+[[1;31mERROR[m]   location: variable registrationDTO of type com.infy.userms.dto.UserRegistrationDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[58,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setCreatedAt(java.time.LocalDateTime)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[59,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setUpdatedAt(java.time.LocalDateTime)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[64,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[64,70] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getId()
+[[1;31mERROR[m]   location: variable savedUser of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[71,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[71,60] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[73,55] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[75,20] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[75,84] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[80,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getAccountLockedUntil()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[80,56] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getAccountLockedUntil()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[81,88] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getAccountLockedUntil()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[87,45] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getPassword()
+[[1;31mERROR[m]   location: variable loginDTO of type com.infy.userms.dto.LoginDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[87,65] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getPassword()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[93,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setFailedLoginAttempts(int)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[94,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setLastFailedLoginAttempt(<nulltype>)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[95,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setAccountLockedUntil(<nulltype>)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[99,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[99,57] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getId()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[104,40] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getFailedLoginAttempts()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[105,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setLastFailedLoginAttempt(java.time.LocalDateTime)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[107,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getFailedLoginAttempts()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[109,20] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLastFailedLoginAttempt()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[110,20] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLastFailedLoginAttempt()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[112,20] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setFailedLoginAttempts(int)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[115,20] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setAccountLockedUntil(java.time.LocalDateTime)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[116,16] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[116,60] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEmail()
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[134,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getFirstName()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[135,39] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getFirstName()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[137,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLastName()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[138,38] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLastName()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[140,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getHeadline()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[141,38] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getHeadline()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[143,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getJobTitle()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[144,38] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getJobTitle()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[146,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLocation()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[147,38] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getLocation()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[149,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getSummary()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[150,37] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getSummary()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[152,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getProfilePhotoUrl()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[153,45] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getProfilePhotoUrl()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[155,21] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEducation()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[156,39] cannot find symbol
+[[1;31mERROR[m]   symbol:   method getEducation()
+[[1;31mERROR[m]   location: variable updateDTO of type com.infy.userms.dto.ProfileUpdateDTO
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[159,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setUpdatedAt(java.time.LocalDateTime)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[160,12] cannot find symbol
+[[1;31mERROR[m]   symbol:   method setProfileSetupComplete(boolean)
+[[1;31mERROR[m]   location: variable user of type com.infy.userms.entity.User
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/service/UserService.java:[177,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.service.UserService
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/dto/ApiResponse.java:[19,15] cannot infer type arguments for com.infy.userms.dto.ApiResponse<>
+[[1;31mERROR[m]   reason: cannot infer type-variable(s) T
+[[1;31mERROR[m]     (actual and formal argument lists differ in length)
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/dto/ApiResponse.java:[23,15] cannot infer type arguments for com.infy.userms.dto.ApiResponse<>
+[[1;31mERROR[m]   reason: cannot infer type-variable(s) T
+[[1;31mERROR[m]     (actual and formal argument lists differ in length)
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[23,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[30,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[37,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[44,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[57,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] /Users/prathameshkurve/Desktop/abhash_frontend/code/backend/UserMS/src/main/java/com/infy/userms/exception/GlobalExceptionHandler.java:[64,8] cannot find symbol
+[[1;31mERROR[m]   symbol:   variable log
+[[1;31mERROR[m]   location: class com.infy.userms.exception.GlobalExceptionHandler
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,347 @@
+BASE URL:
+http://localhost:8083/api/v1
+
+---------------------------------
+1. VIEW CONNECTIONS
+---------------------------------
+GET http://localhost:8003/api/v1/connections?userId=1
+
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 1,
+                "fullName": "Rahul Sharma",
+                "jobTitle": "Software Engineer",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url1"
+            },
+            {
+                "id": 2,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T02:14:16.0673505"
+}
+
+---------------------------------
+2. PAGINATION
+---------------------------------
+GET http://localhost:8003/api/v1/connections?userId=1&page=0&size=1
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 1,
+                "fullName": "Rahul Sharma",
+                "jobTitle": "Software Engineer",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url1"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T02:15:08.8202848"
+}
+---------------------------------
+3. SEARCH CONNECTIONS
+---------------------------------
+GET http://localhost:8003/api/v1/connections?userId=1&keyword=engineer
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 1,
+                "fullName": "Rahul Sharma",
+                "jobTitle": "Software Engineer",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url1"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T09:56:49.6382373"
+}
+GET http://localhost:8003/api/v1/connections?userId=1&keyword=manager
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 2,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T09:57:53.5168521"
+}
+---------------------------------
+4. FILTER CONNECTIONS
+---------------------------------
+GET http://localhost:8003/api/v1/connections?userId=1&industry=IT
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 1,
+                "fullName": "Rahul Sharma",
+                "jobTitle": "Software Engineer",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url1"
+            },
+            {
+                "id": 2,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T09:58:48.2407898"
+}
+---------------------------------
+5. SORT CONNECTIONS
+---------------------------------
+GET http://localhost:8003/api/v1/connections?userId=1&sortBy=strength
+{
+    "success": true,
+    "message": "Connections fetched",
+    "data": {
+        "connections": [
+            {
+                "id": 1,
+                "fullName": "Rahul Sharma",
+                "jobTitle": "Software Engineer",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url1"
+            },
+            {
+                "id": 2,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 2
+    },
+    "timestamp": "2025-12-29T10:00:58.6686803"
+}
+
+---------------------------------
+6. MUTUAL CONNECTIONS
+---------------------------------
+GET http://localhost:8003/api/v1/connections/mutual?userId=1&targetUserId=2
+{
+    "success": true,
+    "message": "Mutual connections",
+    "data": {
+        "connections": [
+            {
+                "id": 2,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 1
+    },
+    "timestamp": "2025-12-29T10:04:31.9709892"
+}
+
+---------------------------------
+7. PEOPLE YOU MAY KNOW
+---------------------------------
+GET http://localhost:8003/api/v1/connections/suggestions?userId=1
+
+{
+    "success": true,
+    "message": "People you may know",
+    "data": {
+        "connections": [
+            {
+                "id": 3,
+                "fullName": "Neha Gupta",
+                "jobTitle": "Product Manager",
+                "industry": "IT",
+                "location": "Bangalore",
+                "profilePhotoUrl": "url2"
+            }
+        ],
+        "totalCount": 1
+    },
+    "timestamp": "2025-12-29T10:06:14.9637867"
+}
+
+---------------------------------
+8. SEND CONNECTION REQUEST
+---------------------------------
+POST /connections/requests/send
+Params:
+requesterId=1
+receiverId=4
+{
+    "success": true,
+    "message": "Request sent",
+    "data": null,
+    "timestamp": "2025-12-29T10:07:42.4294524"
+} 
+---------------------------------
+9. VIEW PENDING REQUESTS
+---------------------------------
+GET http://localhost:8003/api/v1/connections/requests/pending?userId=1
+{
+    "success": true,
+    "message": "Pending requests",
+    "data": [
+        {
+            "id": 1,
+            "requesterId": 4,
+            "receiverId": 1,
+            "status": "PENDING"
+        },
+        {
+            "id": 2,
+            "requesterId": 5,
+            "receiverId": 1,
+            "status": "PENDING"
+        }
+    ],
+    "timestamp": "2025-12-29T10:13:20.2797503"
+}
+
+---------------------------------
+10. ACCEPT REQUEST
+---------------------------------
+POST http://localhost:8003/api/v1/connections/requests/accept
+Params:
+requestId=1
+{
+    "success": true,
+    "message": "Request accepted",
+    "data": null,
+    "timestamp": "2025-12-29T10:17:51.7959736"
+}
+---------------------------------
+11. REJECT REQUEST
+---------------------------------
+POST http://localhost:8003/api/v1/connections/requests/reject
+Params:
+requestId=2
+
+{
+    "success": true,
+    "message": "Request rejected",
+    "data": null,
+    "timestamp": "2025-12-29T10:18:50.6515724"
+}
+---------------------------------
+12. FOLLOW USER
+---------------------------------
+POST http://localhost:8003/api/v1/follow
+Params:
+followerId=1
+followedId=5
+{
+    "success": true,
+    "message": "Followed",
+    "data": null,
+    "timestamp": "2025-12-29T10:20:21.1129719"
+}
+---------------------------------
+13. UNFOLLOW USER
+---------------------------------
+DELETE http://localhost:8003/api/v1/follow
+Params:
+followerId=1
+followedId=4
+{
+    "success": true,
+    "message": "Unfollowed",
+    "data": null,
+    "timestamp": "2025-12-29T10:22:10.2735468"
+}
+---------------------------------
+14. VIEW FOLLOWING
+---------------------------------
+GET http://localhost:8003/api/v1/follow?userId=1
+{
+    "success": true,
+    "message": "Following list",
+    "data": [
+        {
+            "id": 3,
+            "followerId": 1,
+            "followedId": 5
+        }
+    ],
+    "timestamp": "2025-12-29T10:22:48.2615592"
+}
+---------------------------------
+15. ADD CONNECTION CATEGORY
+---------------------------------
+POST http://localhost:8003/api/v1/connections/categories
+Params:
+userId=1
+connectionId=2
+categoryName=Friends
+{
+    "success": true,
+    "message": "Category added",
+    "data": null,
+    "timestamp": "2025-12-29T10:24:17.0066152"
+}
+---------------------------------
+16. VIEW CATEGORIES
+---------------------------------
+GET http://localhost:8003/api/v1/connections/categories?userId=1
+{
+    "success": true,
+    "message": "Categories fetched",
+    "data": [
+        {
+            "id": 1,
+            "userId": 1,
+            "connectionId": 2,
+            "categoryName": "Colleagues"
+        },
+        {
+            "id": 2,
+            "userId": 1,
+            "connectionId": 3,
+            "categoryName": "Recruiters"
+        }
+    ],
+    "timestamp": "2025-12-29T10:14:04.1749154"
+}

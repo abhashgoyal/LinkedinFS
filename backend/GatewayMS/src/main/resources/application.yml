@@ -1,0 +1,30 @@
+server:
+ port: 2001
+ 
+spring:
+ application:
+  name: GatewayMS
+ cloud:
+  consul:
+   host: localhost
+  gateway:
+   discovery:
+    locator:
+     enabled: true
+   routes:
+    - id: UserMS
+      uri: lb://UserMS
+      predicates:
+       - Path=/users/**
+    - id: ContentMS
+      uri: lb://ContentMS
+      predicates:
+       - Path=/contents/**
+    - id: NetworkMS
+      uri: lb://NetworkMS
+      predicates:
+       - Path=/networks/**
+    - id: RecruitmentMS
+      uri: lb://RecruitmentMS
+      predicates:
+       - Path=/recruitments/**

@@ -1,0 +1,14 @@
+spring:
+ application:
+  name: mentors
+ cloud:
+  consul:
+   discovery:
+    hostname: localhost
+   host: localhost
+   config:
+    enabled: true
+    prefixes: config
+    defaultContext: application
+    format: YAML
+    
